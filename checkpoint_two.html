@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkpoint Two and Final Self-Assessment</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { max-width: 1000px; margin: 0 auto; padding: 32px 24px 56px; }
+    header { border-bottom: 2px solid #26241c; padding-bottom: 18px; margin-bottom: 28px; }
+    nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    nav a { display:inline-block; padding:6px 11px; border:1px solid #26241c; text-decoration:none; background:#fffdf6; transition:transform .2s, background-color .2s; }
+    nav a:hover { background:#e8e1c9; transform:translateY(-2px); }
+    h1 { font-size:clamp(34px,6vw,54px); line-height:1.1; }
+    h2 { margin:28px 0 10px; font-size:27px; }
+    h3 { margin:0 0 8px; font-size:20px; }
+    p, li { font-size:17px; margin:0 0 12px; }
+    .entry, .assessment { border:1px solid #b7ad98; background:rgba(255,255,255,.45); padding:20px; margin:18px 0; }
+    .score { font-weight:bold; }
+    .note { border-left:4px solid #8b5e34; padding:12px 16px; background:#eee7d7; }
+    ul { padding-left:22px; }
+    @media(max-width:700px) { body { padding:22px 16px 40px; } .entry,.assessment { padding:16px; } }
+  </style>
+</head>
+<body>
+<header>
+  <p>INTERACTIVE SKETCHBOOK · PROCESS DOCUMENTATION</p>
+  <h1>Checkpoint Two + Final Self-Assessment</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="about/about.html">About</a><a href="hierarchy/hierarchy.html">Joplin, Wishing</a><a href="css_basics/css_basics.html">CSS Basics</a><a href="checkpoint_one.html">Checkpoint One</a><a href="box_model/box_model.html">Box Model</a><a href="mid_century_modern_blog/index.html">Mid-Century Blog</a>
+  </nav>
+</header>
+<main>
+<p>This page adds to my earlier process documentation. I am keeping my previous entries and recording the later decisions, revisions, and final evaluation here.</p>
+
+<section class="entry"><h2>Checkpoint Two Entry 1 — Reviewing the whole site (December 7, 2026)</h2><p>I reviewed the pages in my Interactive Sketchbook and looked at the project as one connected website instead of separate class exercises. I checked the homepage, About page, hierarchy exercise, CSS Basics, Box Model, and Mid-Century Modern Blog. This helped me notice that the site has a range of exercises, but the navigation and shared visual details need to be consistent so visitors can understand how the pages connect.</p></section>
+<section class="entry"><h2>Checkpoint Two Entry 2 — Improving the Point of Entry (December 7, 2026)</h2><p>I revised the homepage layout to make it more adaptable to different screen sizes. I kept the two-column layout on wider screens and added a medium-screen breakpoint as well as a small-screen breakpoint. At smaller widths, the content becomes one column, the title scales down, and navigation links have more space around them. I made these changes because a responsive page should remain readable between screen sizes, not only at one desktop size.</p></section>
+<section class="entry"><h2>Checkpoint Two Entry 3 — CSS cleanup (December 7, 2026)</h2><p>I cleaned up the shared stylesheet by removing repeated body declarations and an unnecessary closing style tag. I kept the global reset and added shared rules for images, videos, iframes, smooth scrolling, and visible keyboard focus. This makes the stylesheet easier to understand and gives the pages a more reliable starting point. I also made the embedded video on my About page flexible so it can fit a smaller screen.</p></section>
+<section class="entry"><h2>Checkpoint Two Entry 4 — Navigation and site structure (December 7, 2026)</h2><p>I added a link to this Checkpoint Two page from the homepage and included the page in the navigation here. I also updated the homepage site map so it describes the pages that are actually part of the project. I want visitors to be able to move between the main exercises and the process documentation without reaching a dead end. I still need to click every link on the published version to confirm that GitHub Pages is serving the latest paths correctly.</p></section>
+<section class="entry"><h2>Checkpoint Two Entry 5 — Responsive and interaction testing (December 7, 2026)</h2><p>My homepage navigation uses hover styling with a transition and a small transform, which gives the links feedback when a visitor points to them. I also use Flexbox for the navigation so the links can wrap when there is not enough horizontal space. My next testing step is to resize the browser gradually around the breakpoints, check for horizontal scrolling, and make sure the text and links remain easy to use with both a mouse and a keyboard.</p></section>
+<section class="entry"><h2>Checkpoint Two Entry 6 — Critique and planned revision (December 7, 2026)</h2><p>During the class critique, I received feedback about the parts of my website that could be clearer or stronger. I will use that feedback to decide which details need another revision instead of adding new elements only to make the site larger.</p><p class="note"><strong>Before submitting:</strong> Add the specific feedback you received in critique here, then write what you changed or plan to change in response and why. I do not know the exact comments from your critique, so this part needs your real feedback rather than an invented example.</p></section>
+
+<section class="assessment" id="final-self-assessment">
+<h2>Final Checkpoint Self-Assessment</h2>
+<p>For my final self-assessment, I reviewed the work that is currently included in my Interactive Sketchbook. I considered what is working well and what I would continue improving if I had more time. I chose each score based on the evidence in my website instead of giving myself full points automatically.</p>
+
+<h3>My Strongest Area</h3>
+<p>I think my strongest area is visual design and creativity. I enjoyed creating the personal parts of my Interactive Sketchbook because I could express my interests through the layout, colors, images, and content. My homepage introduces the website and helps visitors understand what they can explore. I also enjoyed experimenting with different styles in the exercises instead of making every page look exactly the same. The Mid-Century Modern Blog is another example of how I practiced arranging content and images into a visual layout.</p>
+
+<h3>My Weakest or Most Unresolved Area</h3>
+<p>The area I would continue improving is responsive design and consistency between pages. Sometimes I focused more on how the website looked on my own computer and did not think enough about how it might appear on a phone or a smaller screen. I also found it challenging to keep navigation and styling consistent while working with different folders and files. If I had more time, I would test every page at mobile, tablet, and desktop sizes, check every link, and make the shared navigation and visual details more consistent. I would also add more screenshots and before-and-after examples to document my revisions.</p>
+
+<h3>What Changed Most?</h3>
+<p>The biggest change for me was my understanding of HTML and CSS. At the beginning of the semester, coding felt confusing because I did not know how HTML elements and CSS properties worked together. I was not confident about creating pages, organizing files, or fixing errors. Throughout the semester, I learned how to structure a website with HTML, style it with CSS, organize files into folders, connect pages with relative links, and use Flexbox and media queries. I also became more comfortable troubleshooting when something did not work. I still have a lot to learn, but I understand website structure much better than I did at the beginning of the class.</p>
+
+<h2>Self-Grading and Reasons</h2>
+<p class="score">1. Responsive Design + Functionality: 18 / 25</p>
+<p>I give myself 18 points because my homepage includes two breakpoints and changes its layout for smaller screens. The navigation can wrap, and the main content changes from a two-column layout to one column on small screens. I also made the embedded video on my About page flexible. I am not giving myself full points because I still need to test every page at different browser widths and make sure there is no horizontal overflow or broken layout.</p>
+
+<p class="score">2. Cohesion + Visual Design: 15 / 20</p>
+<p>I give myself 15 points because my homepage has a clear title, introduction, sections, and a consistent cream and dark-brown color palette. I used headings, spacing, and images to organize the content. However, some pages were created as separate class exercises and still have different visual styles. I could improve the consistency of typography, spacing, colors, and repeated elements across the entire website.</p>
+
+<p class="score">3. Interaction + CSS Development: 11 / 15</p>
+<p>I give myself 11 points because I practiced hover effects, transitions, transforms, Flexbox, and responsive CSS. For example, the navigation links on my homepage change their appearance and move slightly when a visitor hovers over them. These effects give users feedback instead of only decorating the page. I could improve by using interactive treatments more consistently across my custom pages and continuing to explore more CSS techniques.</p>
+
+<p class="score">4. Navigation + Site Structure: 11 / 15</p>
+<p>I give myself 11 points because my project is organized into folders and the homepage links to the major exercises and process pages. I learned how relative file paths connect HTML pages, images, and stylesheets. However, navigation is not completely consistent on every page, and I still need to click through all links on the published version to confirm that they work correctly.</p>
+
+<p class="score">5. Process Documentation: 11 / 15</p>
+<p>I give myself 11 points because Checkpoint One records my earlier development and Checkpoint Two adds six dated entries about reviewing the site, responsive design, CSS cleanup, navigation, testing, and critique. These entries explain decisions and revisions instead of only describing the finished website. I am not giving myself full points because the critique entry still needs the exact feedback I received in class, and screenshots or before-and-after comparisons would make my process documentation stronger.</p>
+
+<p class="score">6. Final Checkpoint Self-Assessment: 8 / 10</p>
+<p>I give myself 8 points because I explain my strongest area, my weakest or most unresolved area, and what changed in my understanding of HTML and CSS. I also explain the reasons for the score in each rubric category. I could make this reflection stronger by adding more specific screenshots and examples from the final published pages after completing my last round of testing.</p>
+
+<h2>Final Score: 74 / 100</h2>
+<p>Overall, I think my Interactive Sketchbook represents my effort and progress throughout the semester. I am proud that I created and published a website with multiple pages and different design exercises. I know that responsive testing, visual consistency, navigation, and process documentation are still areas I can improve. This project helped me understand that building a website takes more than writing HTML and CSS. It also requires planning, creativity, testing, problem-solving, and patience. I feel more confident than I did at the beginning of the semester, and I am interested in continuing to learn about visual communication and website design.</p>
+</section>
+</main>
+</body>
+</html>
